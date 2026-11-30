@@ -1,0 +1,4 @@
+In this course, I expect to learn the fundamentals of web programming
+and improve my skills in creating a website.
+I also expect to use Github, practice version control, and work with other
+students.
